@@ -1,1 +1,1 @@
-Welcome to the lessons wiki!
+![](http://i.imgur.com/L77jRgo.png)
