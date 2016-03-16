@@ -1,1 +1,1 @@
-![Logo](http://i.imgur.com/L77jRgo.png)
+ 
