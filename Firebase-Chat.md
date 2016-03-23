@@ -39,4 +39,4 @@ You should be able to send and receive messages.
 
 # External References:
 
-# [APK Download](https://github.com/cppignite/lessons/raw/master/EightBall/completed/EightBall.apk)
+# [APK Download](https://github.com/cppignite/lessons/raw/master/FirebaseChat/completed/FirebaseChat.apk)
