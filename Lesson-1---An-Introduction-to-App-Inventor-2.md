@@ -35,16 +35,45 @@ A sound in App Inventor 2 is just like a sound in real life. These have to be up
 ### Step 1: Creating a User Interface using the Designer Page
 App Inventor 2 contains two different pages for creating an application. In most cases, both are required to making a fully-functional application. The first screen we will learn to use is the User Interface screen. The user interface is what allows a user to interact and use an application and therefore we will primarily be dealing with the visual parts of your application.
 
-We will start by placing something in your application. Since we will be making a soundboard we should consider what layout we will be using for what is on screen. We will be placing images on the screen that when clicked will make a sound. To do this we will need a few different components. Since we will be placing and arranging images on screen we should see what is available to us in the Layouts section of the Palette toolbar. In here there is something called a Table Arrangement. Drag and drop this onto your screen. With the TableArrangement selected, go into the Properties toolbar and change the number of columns and rows to 3. After this, insert 9 button objects from the User Interface tab in the Palette toolbar and arrange them in the TableArrangement. Once this is done you should upload the images and sound files you will be using in your program via the Media toolbar (you may need to download these first). Once these are uploaded change the image for each button to one of the uploaded image files. For the audio you will need to go into the Media tab in the Palette toolbar and drag 9 Sound components onto the screen. These will appear below the phone screen in a section called "non-visible" components.For each of the Sound components you will need to assign a source in the Properties tab. Once you have all this done your screen should look like this.
+We will start by placing something in your application. Since we will be making a soundboard we should consider what layout we will be using for what is on screen. We will be placing images on the screen that when clicked will make a sound. To do this we will need a few different components. Since we will be placing and arranging images on screen we should see what is available to us in the Layouts section of the Palette toolbar. In here there is something called a Table Arrangement. Drag and drop this onto your screen. 
+
+![EmptyTable](https://raw.githubusercontent.com/cppignite/lessons/master/SoundBoard/img/EmptyTable.PNG)
+
+With the TableArrangement selected, go into the Properties toolbar and change the number of columns and rows to 3.
+
+![TableArrangementEdit](https://raw.githubusercontent.com/cppignite/lessons/master/SoundBoard/img/TableArrangementEdit.PNG)
+
+After this, insert 9 button objects from the User Interface tab in the Palette toolbar and arrange them in the TableArrangement. 
+
+![ButtonsRaw](https://raw.githubusercontent.com/cppignite/lessons/master/SoundBoard/img/ButtonsRaw.PNG)
+
+We need to change how the buttons look. Lets make them into squares by changing the height and width of each button to 100 pixels each in the Properties tab. Also lets get rid of the text on each button in the Properties tab as well. Your screen should now look like this.
+
+![ButtonsFixed](https://raw.githubusercontent.com/cppignite/lessons/master/SoundBoard/img/ButtonsFixed.PNG)
+
+Once this is done you should upload the images and sound files you will be using in your program via the Media toolbar (you may need to download these first). Once these are uploaded change the image for each button to one of the uploaded image files. For the audio you will need to go into the Media tab in the Palette toolbar and drag 9 Sound components onto the screen. These will appear below the phone screen in a section called "non-visible" components. For each of the Sound components you will need to assign a source in the Properties tab. Once you have all this done your screen should look like this.
+
+![UIDone](https://raw.githubusercontent.com/cppignite/lessons/master/SoundBoard/img/UIDone.PNG)
 
 ### Step 2: Programming Logic using the Block Editor
 
 With your user interface (UI) complete you will now need to work in the Blocks screen. You can switch to the blocks screen by clicking the tab at the top right corner of the screen called "Blocks." On this screen we will be telling a button what to do when it is pressed. The first thing we need to do is go to the Blocks tab on the left and then place a block from Button1 in. Once you have this block we then need to go scroll down the Blocks tab and pull a block from Sound1 to play the sound when Button1 is clicked. Drop the play block into the click block to make the button play the sound when clicked. The blocks we need and how to set them up are shown below.
 
+![ButtonBlocks](https://raw.githubusercontent.com/cppignite/lessons/master/SoundBoard/img/ButtonBlocks.PNG)
 
 With this first chunk of blocks done we just need to do the same for the rest of the buttons. Your screen should similar to this when done.
 
-With your buttons set up on your screen and programmed to play a sound we just need to decrease the time interval between sounds. This can be done by going into each Sound in the Components tab on the Designer screen and changing the MinimumInterval (ms) to 0 if it is not already this. Once this is done to all nine Sounds your app is ready to be tested and published.
+![ButtonBlocksComplete](https://raw.githubusercontent.com/cppignite/lessons/master/SoundBoard/img/ButtonBlocksComplete.PNG)
+
+With your buttons set up on your screen and programmed to play a sound we just need to decrease the time interval between sounds. This can be done by going into each Sound in the Components tab on the Designer screen and changing the MinimumInterval (ms) to 0 if it is not already this and repeat this for all nine. 
+
+![TimeInterval](https://raw.githubusercontent.com/cppignite/lessons/master/SoundBoard/img/TimeInterval.PNG)
+
+All that is left now is to give your app an icon and tidy up some names such as the AppName for the Screen component. This can all be done using the Components tab and changing around different fields for the Screen.
+
+![ScreenProperties](https://raw.githubusercontent.com/cppignite/lessons/master/SoundBoard/img/ScreenProperties.PNG)
+
+Once this is done your app is ready to be tested and published!
 
 ### Step 3: Publishing your App to the Play Store
 
