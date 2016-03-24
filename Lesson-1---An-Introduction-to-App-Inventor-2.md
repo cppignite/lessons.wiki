@@ -39,17 +39,14 @@ We will start by placing something in your application. Since we will be making 
 
 ### Step 2: Programming Logic using the Block Editor
 
-With your user interface (UI) complete you will now need to work in the Blocks screen. You can switch to the 
+With your user interface (UI) complete you will now need to work in the Blocks screen. You can switch to the blocks screen by clicking the tab at the top right corner of the screen called "Blocks." On this screen we will be telling a button what to do when it is pressed. The first thing we need to do is go to the Blocks tab on the left and then place a block from Button1 in. Once you have this block we then need to go scroll down the Blocks tab and pull a block from Sound1 to play the sound when Button1 is clicked. Drop the play block into the click block to make the button play the sound when clicked. The blocks we need and how to set them up are shown below.
 
-![App Inventor Example](http://appinventor.mit.edu/explore/sites/all/files/ai2tutorials/paintPot2/PaintPotAllBlocks.png)
-Vestibulum metus lacus, convallis in sodales eu, suscipit sit amet est. Praesent bibendum turpis nisl, in pharetra augue pulvinar nec. Integer scelerisque vestibulum tincidunt. Cras facilisis pharetra gravida. Pellentesque congue enim ac malesuada vulputate. Nam interdum tincidunt tincidunt. Nulla laoreet ante ut arcu pellentesque tempor. Nunc vel elementum nibh, eget fermentum justo. Nulla nec orci in augue tempor suscipit. Nam ante ligula, egestas at libero euismod, pulvinar venenatis odio. Pellentesque nec mi venenatis, ullamcorper lorem sit amet, mattis orci. Integer vitae varius purus. Curabitur maximus vehicula sapien, id efficitur dolor feugiat eu. Aliquam non fringilla massa, in hendrerit diam. Curabitur imperdiet sollicitudin felis, sed dictum turpis tincidunt quis. Cras id felis est.
+
+With this first chunk of blocks done we just need to do the same for the rest of the buttons. Your screen should similar to this when done.
+
+With your buttons set up on your screen and programmed to play a sound we just need to decrease the time interval between sounds. This can be done by going into each Sound in the Components tab on the Designer screen and changing the MinimumInterval (ms) to 0 if it is not already this. Once this is done to all nine Sounds your app is ready to be tested and published.
 
 ### Step 3: Publishing your App to the Play Store
-Ut volutpat hendrerit hendrerit. Morbi fringilla, lorem quis vestibulum porttitor, odio mi dictum augue, ac mattis lorem nibh vitae felis. Pellentesque feugiat iaculis felis sed semper. Sed ut tristique justo. Aenean risus odio, convallis nec semper eu, commodo ut libero. Curabitur ultricies, erat vitae blandit vestibulum, massa libero iaculis leo, vel posuere nibh risus iaculis nibh. Aliquam augue quam, facilisis a dictum vitae, volutpat vel ipsum. Suspendisse tincidunt nunc metus, ut accumsan ligula vestibulum et.
 
-# External References:
-1. [Variables](https://en.wikipedia.org/wiki/Variable_(computer_science))
-2. [Lists](https://en.wikipedia.org/wiki/List_(abstract_data_type))
-3. [App Inventor 2](https://en.wikipedia.org/wiki/List_(abstract_data_type))
 
 # [APK Download](https://github.com/cppignite/lessons/raw/master/SoundBoard/completed/Drum_Soundboard.apk)
