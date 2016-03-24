@@ -28,7 +28,7 @@ You can create a simple layout using a 3x5 TableArrangement, feel free to style 
 
 Be sure to rename your buttons so we don’t have to go back and forth when were editing in block mode. Luckily if we add them in the correct order, most of them will be named for us.
 ### Block Logic Editor: 
-Before we go over the steps to complete this project, we must understand how the calculator will work. We will keep track of three values using global variables: the value the user typed before the operator, the last operator the user typed, and the current value the user is typing. We will need to set up several procedures depending on what type of button the user presses.
+Before we go over the steps to complete this project, we must understand how the calculator will work. We will keep track of three values using global variables: the value the user typed before the operator, the last operator the user typed, and the current value the user is typing. We will need to set up several procedures and call them when their respective button is pressed.
 
 If the user presses a number, the number should be added to the end of the CurrentValue. There a couple of math concepts we need to understand here. When the user clicks on a number button, the entire value should shift the entire number to the left by one digit and add our new number as the right most digit. For example, if our current value is 244 and the user presses 2 the new value should be 2442. This can be accomplished mathematically by multiplying the current number by 10 and adding the pressed number to the result. 
 
