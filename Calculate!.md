@@ -20,7 +20,7 @@ An App Inventor procedure collects a sequence of blocks together into a group. Y
 ![Procedures](https://raw.githubusercontent.com/cppignite/lessons/master/Calculator/img/ProcedureCreation.gif)
 
 
-# Let's Get Started: 
+# Let's Get Started
 ### User Interface Designer:
 You can create a simple layout using a 3x5 TableArrangement, feel free to style it however suits your fancy (simply changing the background, and button size can yield similar results to the image on the right). We will also need a label which will display our result and a reset button to clear the calculator.
 ![LayoutBoth](https://raw.githubusercontent.com/cppignite/lessons/master/Calculator/img/LayoutBoth.png)
