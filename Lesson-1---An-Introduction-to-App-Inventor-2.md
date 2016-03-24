@@ -73,9 +73,6 @@ All that is left now is to give your app an icon and tidy up some names such as 
 
 ![ScreenProperties](https://raw.githubusercontent.com/cppignite/lessons/master/SoundBoard/img/ScreenProperties.PNG)
 
-Once this is done your app is ready to be tested and published!
-
-### Step 3: Publishing your App to the Play Store
-
+Once this is done your app is ready to be tested and installed on a phone!
 
 # [APK Download](https://github.com/cppignite/lessons/raw/master/SoundBoard/completed/Drum_Soundboard.apk)
