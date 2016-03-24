@@ -64,5 +64,7 @@ price: $456
 ```
 
 # External References:
+1. [Barcode Scanner](http://ai2.appinventor.mit.edu/reference/components/sensors.html#BarcodeScanner)
+2. [TinyWebDB](http://ai2.appinventor.mit.edu/reference/components/storage.html#TinyWebDB)
 
 # [APK Download](https://github.com/cppignite/lessons/raw/master/AmazonBooks/completed/amazonbooks.apk)
