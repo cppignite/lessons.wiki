@@ -1,7 +1,7 @@
 # Overview
 In this lesson we will use the canvas to handle user touch events. We will also use procedures for repeated and random behavior.
 
-# Concepts
+# New Concepts
 ### Canvas:
 A surface where you can put objects on a given location.
 ### Image Sprite
@@ -12,7 +12,7 @@ An interactive image that can be put on a canvas. It reacts to collisions and to
 ### Random
 Selecting a random location out of the possible locations.
 
-# Getting Started
+# Let's Get Started
 ## Designer
 We will need:
 * Canvas
