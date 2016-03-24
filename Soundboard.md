@@ -31,7 +31,7 @@ A sound in App Inventor 2 is just like a sound in real life. These have to be up
 
 ![Sounds](https://raw.githubusercontent.com/cppignite/lessons/master/SoundBoard/img/Sounds.PNG)
 
-# The Breakdown
+# Let's Get Started
 ### Step 1: Creating a User Interface using the Designer Page
 App Inventor 2 contains two different pages for creating an application. In most cases, both are required to making a fully-functional application. The first screen we will learn to use is the User Interface screen. The user interface is what allows a user to interact and use an application and therefore we will primarily be dealing with the visual parts of your application.
 
