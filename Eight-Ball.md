@@ -44,9 +44,8 @@ Using the tools provided:
 1. [8_ball.png](https://raw.githubusercontent.com/cppignite/lessons/master/EightBall/media/8_ball.png)
 
 # External References:
-1. [Java Arrays](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html)
-2. [Java Random](https://docs.oracle.com/javase/7/docs/api/java/util/Random.html)
-3. [Android Sensors](http://developer.android.com/guide/topics/sensors/sensors_overview.html)
-4. [Canvas](http://ai2.appinventor.mit.edu/reference/components/animation.html)
+1. [Lists](http://appinventor.mit.edu/explore/ai2/support/blocks/lists.html)
+2. [Sensors](http://ai2.appinventor.mit.edu/reference/components/sensors.html)
+3. [Canvas](http://ai2.appinventor.mit.edu/reference/components/animation.html)
 
 # [APK Download](https://github.com/cppignite/lessons/raw/master/EightBall/completed/EightBall.apk)
