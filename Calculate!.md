@@ -51,6 +51,6 @@ Using the tools provided:
 # Stretch Goals:
 1. Create a Quadratic Formula Calculator. Using Math operations and number inputs create a calculator which solves the quadratic equation.
 2. Implement negative numbers. Currently the calculator only works with an input of positive numbers. How could we allow negative numbers?
-3. Implement the parenthesis operators. This one will require some work and additional research. See pages like [this](http://stackoverflow.com/questions/9785553/how-does-a-simple-calculator-with-parentheses-work), and [this](http://www.paulgriffiths.net/program/c/calc1.php) for more info.
+3. Implement the parenthesis operators. This one will require some work and additional research. See pages like [this](http://stackoverflow.com/questions/9785553/how-does-a-simple-calculator-with-parentheses-work) or [this](http://www.paulgriffiths.net/program/c/calc1.php) for more info.
 
 # [APK Download](https://github.com/cppignite/lessons/raw/master/Calculator/completed/calc.apk)
