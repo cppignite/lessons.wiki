@@ -48,4 +48,9 @@ Using the tools provided:
 2. [Sensors](http://ai2.appinventor.mit.edu/reference/components/sensors.html)
 3. [Canvas](http://ai2.appinventor.mit.edu/reference/components/animation.html)
 
+# Stretch Goals:
+1. Add sounds to indicate which type of response the user got. IE if the eight ball said 'Not a chance in hell' the device would emit a negative or incorrect sound.
+2. Add a 'I don't like the that answer' button. When the user presses this button, the response that is currently on the eight ball should never be shown again.
+3. Using the gyroscope sensor (instead of the accelerometer), have the eight ball generate different responses (using separate lists) based on how the phone is shook. See [http://ai2.appinventor.mit.edu/reference/components/sensors.html#GyroscopeSensor](this link) for more info on the gyroscope sensor.
+
 # [APK Download](https://github.com/cppignite/lessons/raw/master/EightBall/completed/EightBall.apk)
