@@ -77,8 +77,7 @@ Once this is done your app is ready to be tested and installed on a phone!
 
 # Stretch Goals
 1. Want to be able to pause longer sounds? Have your buttons stop what is playing when clicked (bonus: have it stop what is playing when long clicked)
-2. Turn your soundboard into a joke machine! Instead of using sounds, have your soundboard's buttons display different texts or images when clicked to tell a joke! Be sure to have it play a laugh track at the end of the joke!
-3. 
-
+2. Turn your soundboard into a joke machine! Instead of using sounds, have your soundboard's buttons display different texts or images when clicked to tell a joke. Be sure to have it play a laugh track at the end of the joke!
+3. Using the Camera and/or SoundRecorder, create your own images and/or sounds to use in your app. You can take pictures of your friends and assign them to buttons or record your own jokes to be used in conjunction with the second stretch goal.
 
 # [APK Download](https://github.com/cppignite/lessons/raw/master/SoundBoard/completed/Drum_Soundboard.apk)
