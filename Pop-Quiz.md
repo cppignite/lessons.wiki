@@ -27,7 +27,30 @@ Add these block components to your code to create a list of variables. Many apps
 
 ![](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/img/ui.png)
 
-we have two labels on the top of the screen. Both of which are centered. The label on top which has a text size of 40 will act as a title for our app acting only as esthetic; while the label on bottom, which has a text size of 25, will display the questions for our quiz. We’ll leave that text as … and change it later.
+Here is the finished UI. Let's get started.
+
+![](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/img/ui1.png)
+Alright so we have a pretty minimal ui design going here with only two labels and two buttons.
+
+![](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/img/ui2.png)
+
+Change the label properties to font size 40 and 25 and center them on the screen by adjusting their alignment property and setting their width to 100%.
+
+![](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/img/ui3.png)
+
+Now we can work on the buttons, first we need to align them next to each other with a horizontal arrangement.
+
+![](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/img/ui4.png)
+
+Let's resize our buttons and our horizontal arrangement to make them stretch across our screen.
+
+![](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/img/ui5.png)
+
+Now we can rename the buttons.
+
+![](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/img/ui6.png)
+
+Lastly we need to set the height of the question text to 'fill parent' this will cause our question label to take the renaming space on the screen.
 
 Let’s add some sounds to indicate when the player got the question right and when they got it wrong.
 
