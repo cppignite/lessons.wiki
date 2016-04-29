@@ -95,7 +95,7 @@ And there you have it, this block will check the answer and play the right sound
 Now do the same for the false click change the value the conditional wants to false and we should have a completed quiz app!
 # Media and Assets
 1. [Correct Sound](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/assets/correct.mp3)
-2. [Incorrect Sound](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/assets/incorrect.mp3)
+2. [Incorrect Sound](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/assets/wrong.mp3)
 
 # Stretch Goals
 1. Try and make your app keep track of score and announce it at the end of the game. Use a global variable to keep track of the score and rather than restarted when we hit the end, just announce the score. Add an additional label to your screen so the user can see their score at all times.
