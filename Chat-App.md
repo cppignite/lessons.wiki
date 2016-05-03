@@ -16,6 +16,14 @@ We will be using the SystemTime block from the Clock component. This will allow 
 ![VoiceRecognizer](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/Clock.png)
 
 # Let's Get Started:
+### Firebase Properties
+In the Designer view, under Firebase Properties, use these values for FirebaseURL and ProjectBucket.
+FirebaseURL:
+https://cppignitechatapp.firebaseio.com/
+
+ProjectBucket:
+FirebaseChat
+
 ### User Interface Designer:
 We will need  a text box, two buttons, a ListView, a Firebase component, a Clock component, and a VoiceRecognizer component.
 ![DesignerView](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/DesignerView.png)
