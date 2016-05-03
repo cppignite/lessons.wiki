@@ -37,7 +37,7 @@ ProjectBucket:
 
 #### MessagesList Setup
 1. Initialize a list to store the messages to an empty list.
-2. Inside a Firebase DataChanged block, add the message values to the variable you initialized in step 1. Note: be sure to add the new messages to the start of the list, not the end (hint: use index 1)
+2. Inside a Firebase DataChanged block, add the message Value to the list variable you initialized in step 1(hover your mouse over 'value' to find the 'get value' block). Note: be sure to add the new messages to the start of the list, not the end (hint: use index 1)
 3. Set the MessageList to the message variable. This will ensure that the UI actually updates with the new messages.
 
 #### TEST
