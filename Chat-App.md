@@ -6,9 +6,9 @@ In this lesson we will be creating a chat app that sends and receives messages i
 We will need a database to store all the messages. Firebase is a database that will allow us to store, and receive messages in real-time. Here are the Firebase code blocks that we will be using.
 ![Firebase](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/Firebase.png)
 
-### VoiceRecognizer
-The VoiceRecognizer component allows us to use the built in Google Voice Recognition API (Application Programmer Interface) of the phone. Here are the VoiceRecognizer code blocks that we will be using.
-![VoiceRecognizer](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/SpeechRecognizer.png)
+### SpeechRecognizer
+The SpeechRecognizer component allows us to use the built in Google Voice Recognition API (Application Programmer Interface) of the phone. Here are the SpeechRecognizer code blocks that we will be using.
+![SpeechRecognizer](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/SpeechRecognizer.png)
 
 ### Clock
 We will be using the SystemTime block from the Clock component. This will allow us to get a somewhat unique and in order key for our key-value Firebase database.
