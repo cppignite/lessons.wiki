@@ -33,7 +33,7 @@ ProjectBucket:
 
 ### Logic :
 #### SendButton Setup
-1. Create an event handler for the SendButton
+1. Create an event handler for the SendButton (SendButton .Click)
 2. Use the Firebase StoreValue block to store the Text from the MessageBox as the value. For the tag, use the SystemTime from the clock component.
 3. After the Firebase StoreValue, reset the MessageBox to " " so the user can enter the next message. The " " block can be found under Text.
 
