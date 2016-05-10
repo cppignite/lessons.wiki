@@ -32,8 +32,6 @@ For the score counter:
 1. Handle Edge collision
 1. Reset button
 
-![Blocks](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/blocks.jpg)
-
 ## Media & Assets
 1.	[Starsinthesky.jpg](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Media/Starsinthesky.jpg)
 1.	[star.png](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Media/star.png)
