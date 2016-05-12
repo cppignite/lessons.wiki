@@ -6,11 +6,12 @@ In this lesson we will learn to make a game using the canvas, imagesprites, proc
 A surface where you can put objects on a given location.
 ### Image Sprite
 An interactive image that can be put on a canvas. It reacts to collisions and touches.
-
+![Sprite](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/intro-sprite.png)
 ![Canvas](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/Canvas.png)
 
-### Random
-Selecting a random location out of the possible locations.
+### Clock
+Keeping track of timing and current time.
+
 
 # Let's Get Started
 ## Designer
