@@ -11,7 +11,7 @@ An interactive image that can be put on a canvas. It reacts to collisions and to
 
 ### Clock
 Keeping track of timing and current time.
-![Timer](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/intro-timer.PNG)
+![Timer](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/intro-timer.png)
 
 # Let's Get Started
 ## Designer
