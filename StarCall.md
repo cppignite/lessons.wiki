@@ -45,12 +45,13 @@ For music:
     * start the game (start calling meteors)
 
     ![init](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/initialization.PNG)
-1. Generate meteor at random location
-    
-1. Handle touch event for the meteor
-1. Increment score and keep track of time
-1. Handle Edge collision
-1. Reset button
+1. Score and time tracking
+1. Sprite behavior
+    *	Spawn
+    *	Movement
+    *	Interaction
+1.	Game over!
+1.	Reset button
 
 ## Stretch Goals
 * More random behavior!
