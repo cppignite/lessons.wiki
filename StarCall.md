@@ -44,6 +44,30 @@ For music:
 1. Handle Edge collision
 1. Reset button
 
+## Stretch Goals
+* More random behavior!
+    * Angle of launch
+    * Changing direction
+        * Zig-zag
+        * Slow curve
+        * Simple change
+    * Teleporting?
+    * Slow-down/speed-up
+* Difficulty Curve Tweaks
+**The Current difficulty is linear** _(It gets really hard!)_
+    * Easier
+        * Square-root/logarithmic functions
+        * Piece-wise linear functions (for example, from speed 1-10 growth is 0.5, 10-50 is 0.3, 50+ is 0.1)
+    * Harder
+        * exponential/power functions
+* New features/mechanics!
+    * Meteor size variable
+    * New Type of meteors
+    * Other interaction methods
+    * Gyroscope for tilting
+    * Long touches for special meteors
+
+
 ## Media & Assets
 1.	[Starsinthesky.jpg](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Media/Starsinthesky.jpg)
 1.	[fireball.png](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Media/fireball.png)
