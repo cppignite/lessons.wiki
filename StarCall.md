@@ -37,8 +37,16 @@ For music:
 * set **layer (z)** for gameover sprite above all
 * set **timerInterval** to a small number (i.e. 100) for responsive time tracking.
 
-## Blocks
+## Mechanics
+1. Initial Setup
+    When you start the game, some settings need to be put into place:
+    * make sure game can run (not game over)
+    * establish basic speeds and music
+    * start the game (start calling meteors)
+
+    ![init](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/initialization.PNG)
 1. Generate meteor at random location
+    
 1. Handle touch event for the meteor
 1. Increment score and keep track of time
 1. Handle Edge collision
