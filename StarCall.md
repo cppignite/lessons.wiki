@@ -31,6 +31,12 @@ For music:
 
 ![Designer](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/designer.PNG) 
 
+##Specific Properties
+* set **screen orientation** at Screen to be `portrait`
+* set **layer (z)** for meteor sprite above the earth sprite
+* set **layer (z)** for gameover sprite above all
+* set **timerInterval** to a small number (i.e. 100) for responsive time tracking.
+
 ## Blocks
 1. Generate meteor at random location
 1. Handle touch event for the meteor
