@@ -54,7 +54,7 @@ For music:
     * Teleporting?
     * Slow-down/speed-up
 * Difficulty Curve Tweaks
-**The Current difficulty is linear** _(It gets really hard!)_
+(**The Current difficulty is linear**, _It gets really hard!_)
     * Easier
         * Square-root/logarithmic functions
         * Piece-wise linear functions (for example, from speed 1-10 growth is 0.5, 10-50 is 0.3, 50+ is 0.1)
