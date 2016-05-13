@@ -50,20 +50,43 @@ For music:
 1. Score and time tracking
 
     **Every time player stops a meteor, they get a point! also keep track how long they survived!**
-    * We will increase the score by 1 if the procedure is called.
-    * Every time the timer ticks, we increase the time survived by the interval amount **if** _the game is still going_.
+
+    **When** the procedure is _called_:
+    * We will increase the score by 1.
+
+    **If** _the game is still going_:
+    * Every time the timer ticks, we increase the time survived by the interval amount.
 
     ![score](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/tracking.PNG)
 
 1. Sprite behavior
-    *	Spawn
-    *	Movement
-    *	Interaction
+    *	Spawn / Movement
 
+        **This is where you make the meteor with new location and speeds.**
+
+        **When** this procedure is _called_:
+        * Pick a new spot for the horizontal location! From the left of the screen to the right.
+        * Make sure the meteor is heading downwards.
+        * Set the meteor's speed
+        * It's all set! Make it visible.
+
+        ![Spawn](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/sprite-behavior.PNG)
+
+    *	Interaction
+        
+        **This is when the player taps the meteor.**
+
+        **If** the game is _still going_:
+        * Hide the tapped meteor
+        * Then we call the procedure to increase the score **AND** speed of next meteors.
+        * After that we call the procedure to make new meteor
+
+        ![interaction](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/sprite-interaction.PNG)
 1.	Game over!
 
     **The player lost! Tell them.**
-    * If the meteor touches **any** of the bottom `edges`, the player lost!
+
+    **If** the meteor touches **any** of the bottom `edges`:
     * Then we need to show them they lost
     * Stop the game/meteors from falling
 
