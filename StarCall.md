@@ -39,19 +39,44 @@ For music:
 
 ## Mechanics
 1. Initial Setup
-    When you start the game, some settings need to be put into place:
-    * make sure game can run (not game over)
-    * establish basic speeds and music
-    * start the game (start calling meteors)
+
+    **When you start the game, some settings need to be put into place:**
+    * Make sure game can run (not game over)
+    * Establish basic speeds and music
+    * Start the game (start calling meteors)
 
     ![init](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/initialization.PNG)
+
 1. Score and time tracking
+
+    **Every time player stops a meteor, they get a point! also keep track how long they survived!**
+    * We will increase the score by 1 if the procedure is called.
+    * Every time the timer ticks, we increase the time survived by the interval amount **if** _the game is still going_.
+
+    ![score](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/tracking.PNG)
+
 1. Sprite behavior
     *	Spawn
     *	Movement
     *	Interaction
+
 1.	Game over!
-1.	Reset button
+
+    **The player lost! Tell them.**
+    * If the meteor touches **any** of the bottom `edges`, the player lost!
+    * Then we need to show them they lost
+    * Stop the game/meteors from falling
+
+    ![gameOver](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/sprite-edge.PNG)
+
+1.    Reset button
+
+    **Let them play the game again!**
+    * Reset the variables to original values
+    * Hide the game-over sprite
+    * Start the game
+
+    ![reset](https://raw.githubusercontent.com/cppignite/lessons/master/StarCall/Img/resetting.PNG)
 
 ## Stretch Goals
 * More random behavior!
