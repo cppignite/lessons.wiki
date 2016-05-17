@@ -1,11 +1,13 @@
 # Overview
 In this lesson we will be using a barcode scanner to get riddles from QR codes. Then, we will use a substitution cipher to decrypt the text containing the riddles.
-Note: You will need to install this android barcode scanner app before starting this project.
+
+Note: You will need to install this android barcode scanner app before starting this project. Most of you should already have it on your phones.
 (https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=en)
 
 # New Concepts
 ### Barcode Scanner:
 Add these block components to your code to use the phone's barcode scanner. Note that you will need a barcode scanner installed for this to work.
+
 ![BarcodeScanner](https://raw.githubusercontent.com/cppignite/lessons/master/AmazonBooks/img/BarcodeScanner.png)
 
 # Let's Get Started:
@@ -15,8 +17,9 @@ We will need the following components
 *  10 buttons in the TableLayout (width=20% each)
 *  2 Buttons
 *  4 Labels (For Decrypted_Message, and Encrypted_Message: height=20%)
-*  BarcodeScanner.
-![DesignerView](https://raw.githubusercontent.com/cppignite/lessons/master/AmazonBooks/img/DesignerView.png)
+*  BarcodeScanner
+
+![DesignerView](https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/DesignerView.png)
 
 ### Logic :
 #### Variables Setup
@@ -40,6 +43,9 @@ When you click the DecryptButton:
 2. Do this 5 times, for every pair of the substitution boxes.
 3. Set the Decrypted_Message text to the variable message.
 
+![Substituted Result](https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/ReplaceText.png)
+
+
 #### TEST
 Use this key and QR code to test the app.
 
@@ -55,4 +61,4 @@ Use this key and QR code to test the app.
 # External References:
 1. [Barcode Scanner](http://ai2.appinventor.mit.edu/reference/components/sensors.html#BarcodeScanner)
 
-# [APK Download](https://github.com/cppignite/lessons/raw/master/AmazonBooks/completed/amazonbooks.apk)
+# [APK Download](https://github.com/cppignite/lessons/raw/master/RiddleScanner/completed/RiddleScanner.apk)
