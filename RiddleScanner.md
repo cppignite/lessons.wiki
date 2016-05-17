@@ -70,6 +70,8 @@ Use this key and QR code to test the app.
 ====Decrypted====
 I’m tall when I’m young and I’m short when I’m old. What am I?
 ```
+![CompletedApp](https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/CompletedAppScreenshot.png)
+
 # External References:
 # Stretch Goals
 1. Add another button that will allow you to speak search keywords. After you speak the keywords, the app should put the spoken text into the search bar, and search just like if you were to press the Search by Keyword button.
