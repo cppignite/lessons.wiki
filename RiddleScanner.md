@@ -70,7 +70,7 @@ Use this key and QR code to test the app.
 ====Decrypted====
 I’m tall when I’m young and I’m short when I’m old. What am I?
 ```
-![CompletedApp](https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/CompletedAppScreenshot.png)
+<img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/CompletedAppScreenshot.png" width="300">
 
 # External References:
 # Stretch Goals
