@@ -48,9 +48,19 @@ When you click the DecryptButton:
 
 #### TEST
 Use this key and QR code to test the app.
+![Test QRCode](https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/qrcodeTest.png)
 
 ```
-
+====Substitution Cipher Key====
+7 = i
+4 = o
+1 = a
+8 = w
+3 = m
+====Encrypted====
+7’3 t1ll 8hen 7’3 y4ung 1nd 7’3 sh4rt 8hen 7’3 4ld. 8h1t 13 7?
+====Decrypted====
+I’m tall when I’m young and I’m short when I’m old. What am I?
 ```
 # External References:
 # Stretch Goals
