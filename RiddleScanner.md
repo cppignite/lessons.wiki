@@ -74,9 +74,9 @@ I’m tall when I’m young and I’m short when I’m old. What am I?
 
 # External References:
 # Stretch Goals
-1. Add another button that will allow you to speak search keywords. After you speak the keywords, the app should put the spoken text into the search bar, and search just like if you were to press the Search by Keyword button.
-2. It is silly that you have to erase the sample text "Enter ISBN or Keywords" when you want to search for an item. Erase the text when the search box gets focused (a user clicked on it).
-3. When a search is complete, have the app speak, and tell you what the best price is. You will have to write code to figure out the lowest price is, then use text-to-speech.
+1. When the barcode scan finishes have the app speak the encrypted riddle to you.
+2. When a decryption of the riddle is complete, have the app speak the decrypted riddle to you.
+
 
 # External References:
 1. [Barcode Scanner](http://ai2.appinventor.mit.edu/reference/components/sensors.html#BarcodeScanner)
