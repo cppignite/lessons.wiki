@@ -5,4 +5,5 @@
 * [Magic Eight Ball](https://github.com/cppignite/lessons/wiki/Eight-Ball)
 * [Pop Quiz](https://github.com/cppignite/lessons/wiki/Pop-Quiz)
 * [Building a Game](https://github.com/cppignite/lessons/wiki/StarCall)
+* [Riddle Scanner](https://github.com/cppignite/lessons/wiki/RiddleScanner)
 * [Amazon Books](https://github.com/cppignite/lessons/wiki/Amazon-Books)
