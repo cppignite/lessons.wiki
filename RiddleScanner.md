@@ -14,12 +14,19 @@ Add these block components to your code to use the phone's barcode scanner. Note
 ### User Interface Designer:
 We will need the following components
 *  TableLayout(5 columns, 2 rows), 
-*  10 buttons in the TableLayout (width=20% each)
+*  10 TextBox in the TableLayout (width=20% each)
 *  2 Buttons
 *  4 Labels (For Decrypted_Message, and Encrypted_Message: height=20%)
 *  BarcodeScanner
 
 ![DesignerView](https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/DesignerView.png)
+
+Note: TextBoxes BeforeX-AfterX should be arranged like this in the TableLayout
+```
+Before1   Before2   Before3   Before4   Before5
+After1    After2    After3    After4    After5
+
+```
 
 ### Logic :
 #### Variables Setup
@@ -48,6 +55,7 @@ When you click the DecryptButton:
 
 #### TEST
 Use this key and QR code to test the app.
+
 ![Test QRCode](https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/qrcodeTest.png)
 
 ```
