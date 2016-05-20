@@ -91,7 +91,7 @@ I’m tall when I’m young and I’m short when I’m old. What am I?
 8 = e
 2 = o
 1 = r
-5 = w
+6 = w
 ```
 ## Problem Three:
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/3.png">
