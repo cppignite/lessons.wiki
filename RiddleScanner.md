@@ -102,8 +102,9 @@ l = 1
 z = 2
 m = 7
 g = 0
-Remember the encrypted characters are on the left and the decrypted characters are on the right.
+
 ```
+Remember the encrypted characters are on the left and the decrypted characters are on the right.
 ## Problem Four:
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/4.png">
 ```
