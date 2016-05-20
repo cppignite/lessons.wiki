@@ -83,7 +83,6 @@ I’m tall when I’m young and I’m short when I’m old. What am I?
 7 = e
 2 = s
 ```
-***
 ## Problem Two:
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/2.png">
 ```
@@ -94,7 +93,6 @@ I’m tall when I’m young and I’m short when I’m old. What am I?
 1 = r
 5 = w
 ```
-***
 ## Problem Three:
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/3.png">
 ```
@@ -106,7 +104,6 @@ m = 7
 g = 0
 Remember the encrypted characters are on the left and the decrypted characters are on the right.
 ```
-***
 ## Problem Four:
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/4.png">
 ```
@@ -117,7 +114,6 @@ r = 3
 z = ,
 y = .
 ```
-***
 ## Problem Five:
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/5.png">
 ```
@@ -128,7 +124,6 @@ y = .
 1 = n
 6 = h
 ```
-***
 ## Problem Six:
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/6.png">
 ```
@@ -139,7 +134,6 @@ y = .
 2 = e
 0 = n
 ```
-***
 ## Problem Seven:
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/7.png">
 ```
@@ -150,7 +144,6 @@ y = .
 8 = h
 1 = t
 ```
-***
 ## Problem Eight:
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/8.png">
 ```
@@ -161,7 +154,6 @@ y = .
 1 = l
 9 = e
 ```
-***
 ## Problem Nine:
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/9.png">
 ```
@@ -172,7 +164,6 @@ y = .
 8 = u
 3 = o
 ```
-***
 ## Problem Ten:
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/10.png">
 ```
