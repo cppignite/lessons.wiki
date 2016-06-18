@@ -1,6 +1,8 @@
 # Overview
 In this lesson we will be using the GIPHY API to make a GIF Search app.
 
+<img src="https://raw.githubusercontent.com/cppignite/lessons/master/GIFSearch/img/completed_screenshot.png" width="300">
+
 # New Concepts
 ### Web:
 Use this component to call the API using a HTTP GET request. You will also use this component to parse the JSON response to get the GIF url.
@@ -10,7 +12,7 @@ Use this component to display the GIF url.
 
 # Blocks
 Here are some of the blocks we will be using for the app.
-## IMAGE
+![BlocksToUse](https://raw.githubusercontent.com/cppignite/lessons/master/GIFSearch/img/blocks_to_use.png)
 
 # Let's Get Started:
 ### User Interface Designer:
@@ -22,8 +24,7 @@ We will need the following components
 * WebViewer
 * Web
 
-## IMAGE
-DesignerView
+![DesignerView](https://raw.githubusercontent.com/cppignite/lessons/master/GIFSearch/img/designer_view.png)
 
 # JSON (JavaScript Object Notation)
 This is an example of a response when using a HTTP GET request on the GIPHY API.
@@ -48,34 +49,36 @@ This is an example of a response when using a HTTP GET request on the GIPHY API.
 
 ### Logic :
 #### Variables Setup
-1. Initialize a variable called message to " ".
+1. Initialize 4 variables, GIF_response, GIF_response_data, GIF_response_data_image_url, GIF_request_URL, all to " ". 
 
-
-#### ScanButton Setup
-1. Call the BarcodeScanner's DoScan
+#### SearchButton Setup
+1. Set GIF_request_URL to the joined GIPHY API Base URL, and the keyword that the user searched.
+2. Set the GIF_request_URL Label's text to the GIF_request_URL variable. (so you can double check the GIF_request_URL)
+```
+This is the GIPHY API Base URL
+http://api.giphy.com/v1/gifs/random?api_key=dc6zaTOxFJmzC&rating=pg&tag=
+```
 
 
 #### TEST
-Try searching for cats. The request url and response url should look like this:
-
+Try searching for cats. The request url should look like this:
 ```
-request url:
-response url:
+http://api.giphy.com/v1/gifs/random?api_key=dc6zaTOxFJmzC&rating=pg&tag=cats
 ```
 
-![Test QRCode](https://raw.githubusercontent.com/cppignite/lessons/master/RiddleScanner/img/qrcodeTest.png)
+#### SearchButton Setup Part 2
+1. Set Web1's URL to the GIF_request_URL.
+2. Call Web1.Get
 
+#### Extracting the GIF from response
+1. Inside the 'when Web1.GotText block...
+2. Set the GIF_response variable to the JsonTextDecode of the responseContent
+3. Set the GIF_response_data variable to the 'look up in pairs' key:'data' result of the pairs in the GIF_response variable.
+4. Set the GIF_response_data_image_url variable to the 'look up in pairs' key:'data' result of the pairs in the GIF_response_data variable.
+5. Set the GIF_image_URL Label's text to the GIF_response_data_image_url
+6. Call the WebViewers GoToUrl using the GIF_response_data_image_url
 
 # External References:
-# Stretch Goals
-1. When the barcode scan finishes have the app speak the encrypted riddle to you.
-2. When a decryption of the riddle is complete, have the app speak the decrypted riddle to you.
 
+# [APK Download](https://github.com/cppignite/lessons/raw/master/GIFSearch/completed/GIFSearch.apk)
 
-# External References:
-
-1. [Barcode Scanner](http://ai2.appinventor.mit.edu/reference/components/sensors.html#BarcodeScanner)
-
-# [APK Download](https://github.com/cppignite/lessons/raw/master/RiddleScanner/completed/RiddleScanner.apk)
-
-![BarcodeScanner](https://raw.githubusercontent.com/cppignite/lessons/master/AmazonBooks/img/BarcodeScanner.png)
