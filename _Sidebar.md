@@ -7,3 +7,4 @@
 * [Building a Game](https://github.com/cppignite/lessons/wiki/StarCall)
 * [Riddle Scanner](https://github.com/cppignite/lessons/wiki/RiddleScanner)
 * [Amazon Books](https://github.com/cppignite/lessons/wiki/Amazon-Books)
+* [GIF Search](https://github.com/cppignite/lessons/wiki/GIF-Search)
