@@ -1,5 +1,5 @@
 # Overview
-In this lesson we will be making an Android Twitter client that will allow us to post images from the phone's camera.
+In this lesson we will be making an Android Twitter client that will allow us to post images from the phone's camera. On the classroom projector, we will then be able to see live tweets using this service: http://www.tweetbeam.com/
 
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/GIFSearch/img/completed_screenshot.png" width="300">
 
@@ -28,28 +28,6 @@ We will need the following components
 * Twitter
 * Notifier
 
-![DesignerView](https://raw.githubusercontent.com/cppignite/lessons/master/GIFSearch/img/designer_view.png)
-
-# JSON (JavaScript Object Notation)
-This is an example of a response when using a HTTP GET request on the GIPHY API.
-```
-{
-  "data": {
-    ...
-    "type": "gif",
-    "id": "hcrezmYwSLNGE",
-    "url": "http:\/\/giphy.com\/gifs\/cat-sunglasses-hcrezmYwSLNGE",
-    "image_original_url": "http:\/\/media1.giphy.com\/media\/hcrezmYwSLNGE\/giphy.gif",
-    "image_url": "http:\/\/media1.giphy.com\/media\/hcrezmYwSLNGE\/giphy.gif",
-    ...
-  },
-  "meta": {
-    "status": 200,
-    "msg": "OK"
-  }
-}
-
-```
 
 ### Logic :
 #### Variables Setup
