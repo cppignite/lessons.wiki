@@ -11,7 +11,7 @@ Use this component to interact with Twitter. You can post images and/or messages
 Use this component to launch the camera app on your phone and take pictures for use in App Inventor 2.
 
 ### Notifier:
-Use this component to initiate popup alerts on the phone. We will use this to tell the user that the twee
+Use this component to initiate popup alerts on the phone. We will use this to tell the user that the tweet is being posted.
 
 # Blocks
 Here are some of the blocks we will be using for the app.
@@ -30,35 +30,23 @@ We will need the following components
 
 
 ### Logic :
-#### Variables Setup
-1. Initialize 4 variables, GIF_response, GIF_response_data, GIF_response_data_image_url, GIF_request_URL, all to " ". 
+#### LoginButton Setup
+1. When the LoginButton is clicked, call Twitter's Authorize.
+2. When Twitter IsAuthorized, set the PostButton's visibility to true
 
-#### SearchButton Setup
-1. Set GIF_request_URL to the joined GIPHY API Base URL, and the keyword that the user searched.
-2. Set the GIF_request_URL Label's text to the GIF_request_URL variable. (so you can double check the GIF_request_URL)
-```
-This is the GIPHY API Base URL
-http://api.giphy.com/v1/gifs/random?api_key=dc6zaTOxFJmzC&rating=pg&tag=
-```
+#### Camera Setup
+1. When the CameraButton is clicked, call Camera's TakePicture.
+2. Once the user has taken a picture, inside the AfterPicture block set the Image's Picture to be the image from the camera.
+
+#### PostButton Setup
+1. When the PostButton is clicked, call the Twitter component's TweetWithImage.
+Use a status of the text in the MessageBox, combined with " #cppsummercamp". Be sure to include the space before the hashtag so that Twitter can recognize it as a hashtag. For the imagePath, use Image1's Picture.
+2. After the TweetWithImage, call Notifier1's ShowAlert and display a message to the user telling them that the Tweet is being posted. Note: seeing this message doesn't guarantee that the Tweet went through.
 
 
-#### TEST
-Try searching for cats. The request url should look like this:
-```
-http://api.giphy.com/v1/gifs/random?api_key=dc6zaTOxFJmzC&rating=pg&tag=cats
-```
 
-#### SearchButton Setup Part 2
-1. Set Web1's URL to the GIF_request_URL.
-2. Call Web1.Get
 
-#### Extracting the GIF from response
-1. Inside the 'when Web1.GotText block...
-2. Set the GIF_response variable to the JsonTextDecode of the responseContent
-3. Set the GIF_response_data variable to the 'look up in pairs' key:'data' result of the pairs in the GIF_response variable.
-4. Set the GIF_response_data_image_url variable to the 'look up in pairs' key:'data' result of the pairs in the GIF_response_data variable.
-5. Set the GIF_image_URL Label's text to the GIF_response_data_image_url
-6. Call the WebViewers GoToUrl using the GIF_response_data_image_url
+
 
 # External References:
 
