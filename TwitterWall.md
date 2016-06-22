@@ -30,7 +30,7 @@ We will need the following components
 
 
 ### Logic :
-#### LoginButton Setup
+#### Login Setup
 1. When the LoginButton is clicked, call Twitter's Authorize.
 2. When Twitter IsAuthorized, set the PostButton's visibility to true
 
@@ -42,10 +42,6 @@ We will need the following components
 1. When the PostButton is clicked, call the Twitter component's TweetWithImage.
 Use a status of the text in the MessageBox, combined with " #cppsummercamp". Be sure to include the space before the hashtag so that Twitter can recognize it as a hashtag. For the imagePath, use Image1's Picture.
 2. After the TweetWithImage, call Notifier1's ShowAlert and display a message to the user telling them that the Tweet is being posted. Note: seeing this message doesn't guarantee that the Tweet went through.
-
-
-
-
 
 
 # External References:
