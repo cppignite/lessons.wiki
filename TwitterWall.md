@@ -25,8 +25,10 @@ We will need the following components
 * TextBox
 * Image
 * Camera
-* Twitter
 * Notifier
+* Twitter (Be sure to enter the ConsumerKey and ConsumerSecret provided by your instructor)
+
+IMAGE
 
 
 ### Logic :
