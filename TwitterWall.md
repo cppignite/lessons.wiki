@@ -6,7 +6,7 @@ or
 
 https://twitter.com/hashtag/cppsummercamp?src=hash
 
-<img src="https://raw.githubusercontent.com/cppignite/lessons/master/TwitterWall/Completed_Screenshot.png" width="300">
+<img src="https://raw.githubusercontent.com/cppignite/lessons/master/TwitterWall/img/Completed_Screenshot.png" width="300">
 
 # New Concepts
 ### Twitter:
@@ -20,7 +20,7 @@ Use this component to initiate popup alerts on the phone. We will use this to te
 
 # Blocks
 Here are some of the blocks we will be using for the app.
-![BlocksToUse](https://raw.githubusercontent.com/cppignite/lessons/master/TwitterWall/Blocks_to_use.png)
+![BlocksToUse](https://raw.githubusercontent.com/cppignite/lessons/master/TwitterWall/img/Blocks_to_use.png)
 
 # Let's Get Started:
 ### User Interface Designer:
@@ -33,7 +33,7 @@ We will need the following components
 * Notifier
 * Twitter (Be sure to enter the ConsumerKey and ConsumerSecret provided by your instructor)
 
-![TwitterProperties](https://raw.githubusercontent.com/cppignite/lessons/master/TwitterWall/Twitter_Properties.png)
+![TwitterProperties](https://raw.githubusercontent.com/cppignite/lessons/master/TwitterWall/img/Twitter_Properties.png)
 
 
 ### Logic :
@@ -53,5 +53,5 @@ Use a status of the text in the MessageBox, combined with " #cppsummercamp". Be 
 
 # External References:
 
-# [APK Download](https://github.com/cppignite/lessons/raw/master/GIFSearch/completed/GIFSearch.apk)
+# [APK Download](https://github.com/cppignite/lessons/raw/master/TwitterWall/completed/TwitterWall.apk)
 
