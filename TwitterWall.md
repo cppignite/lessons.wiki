@@ -1,5 +1,10 @@
 # Overview
-In this lesson we will be making an Android Twitter client that will allow us to post images from the phone's camera. On the classroom projector, we will then be able to see live tweets using this service: http://www.tweetbeam.com/
+In this lesson we will be making an Android Twitter client that will allow us to post images from the phone's camera. On the classroom projector, we will then be able to see live tweets here: 
+http://www.tweetbeam.com/show?id=aSWQ9
+
+or 
+
+https://twitter.com/hashtag/cppsummercamp?src=hash
 
 <img src="https://raw.githubusercontent.com/cppignite/lessons/master/TwitterWall/Completed_Screenshot.png" width="300">
 
