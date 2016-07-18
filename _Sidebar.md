@@ -9,4 +9,5 @@
 * [Amazon Books](https://github.com/cppignite/lessons/wiki/Amazon-Books)
 * [GIF Search](https://github.com/cppignite/lessons/wiki/GIF-Search)
 * [Twitter Wall](https://github.com/cppignite/lessons/wiki/TwitterWall)
-* [Pong!](https://github.com/cppignite/lessons/wiki/Pong)
+* [Pong](https://github.com/cppignite/lessons/wiki/Pong)
+* [Compass](https://github.com/cppignite/lessons/wiki/Compass)
