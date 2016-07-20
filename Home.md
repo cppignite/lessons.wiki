@@ -27,3 +27,5 @@ Over the past 5 weeks, members of Softcom Lab have actively administered a Andro
 ### Contact
 * [website](http://cppignite.com/)
 * [email](mailto:cppignite@gmail.com?Subject=Hello%20from%20Github!)
+
+[![](http://cppignite.com/images/googleLogo.png)](https://ignitecs.withgoogle.com/)
