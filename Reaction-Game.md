@@ -18,4 +18,4 @@ Now add the logic for when the start button is pressed. First, enable the clock 
 
 Adding the functionality of the timer is as easy as setting the cat to be visible.
 
-The last thing that we need to do is add the functionality for when the ImageSprite is pressed.
+The last thing that we need to do is add the functionality for when the ImageSprite is pressed. Set the 'time' variable to be the duration between when the start button was pressed and when the ImageSprite was pressed. Then, add math functionality to subtract the 'pause' variable from that number to get the user's reaction time. Set the time label to display the user's time and make it visible. Optionally, you can make the ImageSprite be invisible after touching it.
