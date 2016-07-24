@@ -11,3 +11,4 @@
 * [Twitter Wall](https://github.com/cppignite/lessons/wiki/TwitterWall)
 * [Pong](https://github.com/cppignite/lessons/wiki/Pong)
 * [Compass](https://github.com/cppignite/lessons/wiki/Compass)
+* [Reaction Game](https://github.com/cppignite/lessons/wiki/Reaction-Game)
