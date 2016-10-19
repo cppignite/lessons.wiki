@@ -14,6 +14,7 @@ IgniteCS is an after school program that aims to expose high school students to 
 * [Pong](https://github.com/cppignite/lessons/wiki/Pong)
 * [Compass](https://github.com/cppignite/lessons/wiki/Compass)
 * [Reaction Game](https://github.com/cppignite/lessons/wiki/Reaction-Game)
+* [Thermostat](https://github.com/cppignite/lessons/wiki/Thermostat)
 
 ### SoftCom Lab: May 23, 2016 [Original Post](http://softcom.io/2016/05/23/ignitecs-finishes-at-diamond-ranch-high-school/)
 Over the past 5 weeks, members of Softcom Lab have actively administered a Android class at Diamond Ranch High School Learn More. Last Friday, this program finished its last lesson for the quarter. Looking back at the start of IgniteCS there are many things we have learned about teaching computer science and many things we’ve improved with our program. Here’s a summary of the lessons that we covered over the quarter:
