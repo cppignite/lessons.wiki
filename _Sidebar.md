@@ -12,3 +12,4 @@
 * [Pong](https://github.com/cppignite/lessons/wiki/Pong)
 * [Compass](https://github.com/cppignite/lessons/wiki/Compass)
 * [Reaction Game](https://github.com/cppignite/lessons/wiki/Reaction-Game)
+* [Thermostat](https://github.com/cppignite/lessons/wiki/Thermostat)
