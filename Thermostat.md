@@ -40,4 +40,18 @@ We will need a variable to hold the temperature data, so lets create one by drag
 
 ![](https://raw.githubusercontent.com/cppignite/lessons/master/Thermostat/img/Capture9.PNG)
 
-Now
+So now we need to handle what to do when the Firebase server gets the value on screen initialization. We do this by using a Firebase.GotValue block. Within this block we want to set the temp variable to equal the value passed by the GotValue, so drag a 'set global (name) to' block into the GotValue block and set the name of this inner block to be temp. Now hover over the 'value' parameter of the GotValue block and drag it into the 'set global temp to' block. We also want to set the TempLabel text to display this temp data, so drag out a 'set TempLabel.Text to' block under the 'set global temp to' block. Fill the space with the 'get global temp' block (optionally, you can use a 'join' block from the Text blocks to add a degree sign ("°") after the temperature data.
+
+![](https://raw.githubusercontent.com/cppignite/lessons/master/Thermostat/img/Capture10.PNG)
+
+We also need to handle the case in which the data is changed on the server and update the temp variable and TempLabel accordingly. To do this, we use a Firebase.DataChanged block and do exactly what we did for the Firebase.GotValue block again (This is a good time to make use of the Duplicate feature, which can be used by right clicking on any block).
+
+![](https://raw.githubusercontent.com/cppignite/lessons/master/Thermostat/img/Capture11.PNG)
+
+The last thing that we need to do is implement the functionality of the DecreaseButton and IncreaseButton. These buttons are used to change the data manually, but we want to send the updated data to the server (which will be synced back to the phones through the Firebase.DataChanged block). We'll start by dragging out a 'when DecreaseButton.Click' block and putting a 'call FirebaseDB.StoreValue' block within it. For the tag parameter of the StoreValue block, we'll use our "temp" tag (using a text block). For the valueToStore parameter, we need to use a "-" Math block to subtract 1 from the temp variable. Drag the 'get global temp' block into the first part of the minus block and a Math block of value 1 into the second part of the minus block.
+
+![](https://raw.githubusercontent.com/cppignite/lessons/master/Thermostat/img/Capture12.PNG)
+
+For the IncreaseButton, we drag out the 'when IncreaseButton.Click' block and fill it exactly the same as the 'when DecreaseButton.Click', except using a "+" Math block instead of a "-" Math block.
+
+![](https://raw.githubusercontent.com/cppignite/lessons/master/Thermostat/img/Capture13.PNG)
