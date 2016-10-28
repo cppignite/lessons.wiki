@@ -18,6 +18,8 @@ We will need to use several blocks to be able to perform certain operations with
 * Length - This gives us the length of the string. So, if we had the string "Text", the length would be 4 because it has 4 characters.
 
 ![Length](https://github.com/cppignite/lessons/blob/master/FirebaseChat/img/length.png)
+* Segment - This allows us to cut the string from some position of a certain length. In this block example, we would take the "Text" string and cut the string starting at 1, which means our segment will start at 'T' since 'T' is in position 1. The second part of this segment block is to cut a certain length and in our example, we want our cut string to be of length 1. So since 'T' is in position 1 and of length 1, our new cut string is 'T'.
+![Substring](https://github.com/cppignite/lessons/blob/master/FirebaseChat/img/substring.png)
 
 
 # Let's Get Started!
