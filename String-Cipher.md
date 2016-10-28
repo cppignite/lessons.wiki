@@ -4,6 +4,7 @@ In this lesson we will be performing string manipulation. This will allow us to 
 # New Concepts
 ### Procedures:
 Sometimes we want to reuse code over multiple places. Although we could copy and paste code blocks, it is not the ideal way to reuse code because it makes our code look more complicated than it really is. Procedures allow us to only use code blocks once and reuse them wherever we want with one block.
+
 ![Procedure](https://github.com/cppignite/lessons/blob/master/FirebaseChat/img/procedure.png)
 
 ### Clock
