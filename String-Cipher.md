@@ -2,15 +2,17 @@
 In this lesson we will be performing string manipulation. This will allow us to change each character of a string into some other character, allowing us to encrypt/decrypt our string.
 
 # New Concepts
-### Procedures:
+### Procedures
 Sometimes we want to reuse code over multiple places. Although we could copy and paste code blocks, it is not the ideal way to reuse code because it makes our code look more complicated than it really is. Procedures allow us to only use code blocks once and reuse them wherever we want with one block.
 
 ![Procedure](https://github.com/cppignite/lessons/blob/master/FirebaseChat/img/procedure.png)
 
-### Clock
-We will be using the SystemTime block from the Clock component. This will allow us to get a somewhat unique and in order key for our key-value Firebase database.
+### String Manipulation
+We will need to use several blocks to be able to perform certain operations with our text strings.
 
-![VoiceRecognizer](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/Clock.png)
+*Join - allows us to put two text strings and combine them into one
+![Concatenate](https://github.com/cppignite/lessons/blob/master/FirebaseChat/img/concatenate.png)
+
 
 # Let's Get Started!
 ### User Interface Designer:
