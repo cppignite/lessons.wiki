@@ -42,9 +42,6 @@ ProjectBucket:
 #### TEST
 You should be able to send and receive messages.
 
-#### VoiceRecognizer Setup
-1. See if you can figure this out yourself. The code is very similar to the SendButton. Be sure to use SpeechRecognizer Call GetText, and SpeechRecognizer AfterGettingText blocks.
-
 # Stretch Goals:
 1. Make your app play a sound every time you send or receive a message.
 2. Make you app speak the new incoming messages.
