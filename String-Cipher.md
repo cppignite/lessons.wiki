@@ -36,7 +36,6 @@ Plain Text:
 Cipher Text:
 `BCDEFGHIJKLMNOPQRSTUVWXYZAbcdefghijklmnopqrstuvwxyza !?.-_`
 
-![FirebaseProperties](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/FirebaseProperties.png)
 
 # External References:
 
