@@ -49,4 +49,6 @@ You should be able to send and receive messages.
 
 # External References:
 
-# [APK Download](https://github.com/cppignite/lessons/raw/master/FirebaseChat/completed/FirebaseChat.apk)
+# [ENCRYPTION](https://github.com/cppignite/lessons/wiki/String-Cipher)
+
+# [APK Download](https://github.com/cppignite/lessons/blob/master/FirebaseChat/completed/Chat_App.apk)
