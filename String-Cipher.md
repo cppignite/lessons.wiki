@@ -10,7 +10,7 @@ Sometimes we want to reuse code over multiple places. Although we could copy and
 ### String Manipulation
 We will need to use several blocks to be able to perform certain operations with our text strings.
 
-* Join - allows us to put two text strings and combine them into one
+* Join - allows us to put two text strings and combine them into one. e.g "Te"+"xt" = "Text"
 ![Concatenate](https://github.com/cppignite/lessons/blob/master/FirebaseChat/img/concatenate.png)
 
 
