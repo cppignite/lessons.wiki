@@ -1,5 +1,5 @@
 # Overview
-In this lesson we will be creating a chat app that sends and receives messages in real time. We will be using Firebase as our database, and also incorporate voice recognition.
+In this lesson we will be creating a chat app that sends and receives messages in real time. We will be using Firebase as our database, and also add encryption.
 
 # New Concepts
 ### Firebase:
