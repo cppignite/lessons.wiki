@@ -13,7 +13,7 @@ We will be using the SystemTime block from the Clock component. This will allow 
 
 # Let's Get Started!
 ### User Interface Designer:
-We will need  a text box, two buttons, a ListView, a Firebase component, a Clock component, and a SpeechRecognizer component.
+We will need  a text box, two buttons, a ListView, a Firebase component, and a Clock component.
 ![DesignerView](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/DesignerView.png)
 
 ### Firebase Properties
