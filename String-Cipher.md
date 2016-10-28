@@ -16,6 +16,7 @@ We will need to use several blocks to be able to perform certain operations with
 
 ![Index_Of](https://github.com/cppignite/lessons/blob/master/FirebaseChat/img/index_of.png)
 * Length - This gives us the length of the string. So, if we had the string "Text", the length would be 4 because it has 4 characters.
+
 ![Length](https://github.com/cppignite/lessons/blob/master/FirebaseChat/img/length.png)
 
 
