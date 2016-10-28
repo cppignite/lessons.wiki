@@ -12,6 +12,8 @@ We will need to use several blocks to be able to perform certain operations with
 
 * Join - allows us to put two text strings and combine them into one. e.g "Te"+"xt" = "Text"
 ![Concatenate](https://github.com/cppignite/lessons/blob/master/FirebaseChat/img/concatenate.png)
+* Starts at - allows us to find where a certain character starts in a text string. For example, if we had the text string "Text", 'T' would be at position 1, 'e' would be at position 2, 'x' would be at position 3, 't' would be at position 4. If we wanted to know the position of "T', we would get the number 1.
+![Index_Of](https://github.com/cppignite/lessons/blob/master/FirebaseChat/img/index_of.png)
 
 
 # Let's Get Started!
