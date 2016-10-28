@@ -24,9 +24,6 @@ We will need to use several blocks to be able to perform certain operations with
 
 
 # Let's Get Started!
-### User Interface Designer:
-We will need  a text box, two buttons, a ListView, a Firebase component, and a Clock component.
-![DesignerView](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/DesignerView.png)
 
 ### How does a Cipher Work?
 A Cipher works by using a key so that it can transform one letter into another letter. This key also allows us to transfer the encrypted message back into its original message. It is important that everyone uses the same key so that everyone can encrypt and decrypt the same message.
