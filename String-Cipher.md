@@ -28,37 +28,19 @@ We will need to use several blocks to be able to perform certain operations with
 We will need  a text box, two buttons, a ListView, a Firebase component, and a Clock component.
 ![DesignerView](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/DesignerView.png)
 
-### Firebase Properties
-In the Designer view, under Firebase Properties, use these values for FirebaseURL and ProjectBucket.
+### How does a Cipher Work?
+A Cipher works by using a key so that it can transform one letter into another letter. This key also allows us to transfer the encrypted message back into its original message. It is important that everyone uses the same key so that everyone can encrypt and decrypt the same message.
 
-FirebaseURL:
-`https://cpp-ignite.firebaseio.com/`
+Our Cipher Key will be simple to use but still gives us a complicated encrypted message. Our Key will work by turning each letter in the alphabet into the next letter. So, A -> B, B -> C, C -> D, ... , Z -> A.
 
-ProjectBucket:
-`Chat_App`
+Plain Text:
+`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz !?.-_`
+
+Cipher Text:
+`BCDEFGHIJKLMNOPQRSTUVWXYZAbcdefghijklmnopqrstuvwxyza !?.-_`
 
 ![FirebaseProperties](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/FirebaseProperties.png)
 
-### Logic :
-#### SendButton Setup
-1. Create an event handler for the SendButton (SendButton .Click)
-2. Use the Firebase StoreValue block to store the Text from the MessageBox as the value. For the tag, use the SystemTime from the clock component.
-3. After the Firebase StoreValue, reset the MessageBox to " " so the user can enter the next message. The " " block can be found under Text.
-
-#### MessagesList Setup
-1. Initialize a list to store the messages to an empty list.
-2. Inside a Firebase DataChanged block, add the message Value to the list variable you initialized in step 1(hover your mouse over 'value' to find the 'get value' block). Note: be sure to add the new messages to the start of the list, not the end (hint: use index 1)
-![ListInsert](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/ListInsert.png)
-3. Set the MessageList to the message variable. This will ensure that the UI actually updates with the new messages.
-
-#### TEST
-You should be able to send and receive messages.
-
-# Stretch Goals:
-1. Make your app play a sound every time you send or receive a message.
-2. Make you app speak the new incoming messages.
-3. Instead of just showing the message, show the system time, then the message in the format TIME: MESSAGE
-
 # External References:
 
-# [APK Download](https://github.com/cppignite/lessons/raw/master/FirebaseChat/completed/FirebaseChat.apk)
+# [APK Download](https://github.com/cppignite/lessons/blob/master/FirebaseChat/completed/Encrypted_Chat_App.apk)
