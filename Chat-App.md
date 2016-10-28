@@ -24,10 +24,10 @@ We will need  a text box, two buttons, a ListView, a Firebase component, a Clock
 In the Designer view, under Firebase Properties, use these values for FirebaseURL and ProjectBucket.
 
 FirebaseURL:
-`https://cppignitechatapp.firebaseio.com/`
+`https://cpp-ignite.firebaseio.com/`
 
 ProjectBucket:
-`FirebaseChat`
+`Chat_App`
 
 ![FirebaseProperties](https://raw.githubusercontent.com/cppignite/lessons/master/FirebaseChat/img/FirebaseProperties.png)
 
