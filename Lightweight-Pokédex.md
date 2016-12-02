@@ -1,6 +1,12 @@
 # Overview
 In this lesson, we will create a simple Pokédex using firebase, a web viewer, and some UI elements. We will scan some secret hidden codes around the campus and fill up our Pokédex!
 
+#Concepts
+* Database I/O
+* Sequential Task
+* ListView
+* String Manipulation
+
 # Let's Get Started
 ## User Interface Designer
 First, let's set up our **Invisible Components**!
