@@ -13,3 +13,4 @@
 * [Compass](https://github.com/cppignite/lessons/wiki/Compass)
 * [Reaction Game](https://github.com/cppignite/lessons/wiki/Reaction-Game)
 * [Thermostat](https://github.com/cppignite/lessons/wiki/Thermostat)
+* [Lightweight Pokédex](https://github.com/cppignite/lessons/wiki/Lightweight-Pok%C3%A9dex)
