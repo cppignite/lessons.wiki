@@ -61,7 +61,7 @@ Now’s a good time to mention that you can rename components with the rename bu
 ![Rename](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/img/rename.png)
 
 ### Step 2: Programming Logic using the Block Editor
-Now that we’ve built the basics of our UI, let’s move on to the block editor. Let’s keep it simple for now, since the answer to my question is false, when the user clicks false we will play the correct sound when they click true we will play the incorrect sound. 
+Now that we’ve built the basics of our UI, let’s move on to the block editor. Let’s keep it simple for now, since the answer to my question is false, when the user clicks false (which is the correct answer), we will play the correct sound. When they click true (which is the wrong answer), we will play the incorrect sound. 
 
 ![](https://raw.githubusercontent.com/cppignite/lessons/master/Quizzed/img/click_1.png)
 
