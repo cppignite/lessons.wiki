@@ -1,5 +1,5 @@
 # Overview
-In this lesson we will learn to make a simple compass using the Orientation Sensor.
+In this lesson we will learn to make a simple compass using the Orientation Sensor. Prior to conducting this lesson, we must test the program on the phones that will be used ahead of time to ensure that they have a working sensor.
 
 # Let's Get Started:
 ### User Interface
