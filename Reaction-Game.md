@@ -15,14 +15,13 @@ Now insert a Canvas under the bottom label and change its height and width to 'F
 
 ![](https://s31.postimg.org/pstc95l97/Capture3.png)
 
-Lastly, insert a Clock from the 'Sensors' tab of the 'Palette' panel.
+Lastly, insert a Clock from the 'Sensors' tab of the 'Palette' panel.  Initialize the clock to disabled by un-checking the 'TimerEnabled' box in properties. 
+Likewise, ensure the cat sprite & time label are initialized to invisible (by un-checking the 'Visible' box in their respective property).  
 
-![](https://s31.postimg.org/a8lyimb4r/Capture4.png)
+![](https://s19.postimg.org/ehjyoelhf/designer.png)
 
 ## Block Logic Editor
-First we initialize 3 global integer variables to be zero. These variables hold the time at which the start button was pressed, the time that is added to the timer, and the time that it took for the user to press the image of the cat. Now we add the logic of the Screen's initialization. When the screen is initialized, the cat must be hidden as well as the time label, and the timer should be disabled.
-
-![](https://s31.postimg.org/nqsuuwna3/Capture5.png)
+First we initialize 2 global integer variables to be zero. These variables hold the time at which the start button was pressed and the time that is added to the timer.
 
 Now add the logic for when the start button is pressed. First, enable the clock and set the 'start' variable to be the clock's current time. Then set the 'pause' variable to a randomly generated number between 1 and 3. The number added to 'pause' is then added to the clock. Next, move the ImageSprite to a random (x,y) coordinate within the Canvas. Make sure to factor in the width and height of the ImageSprite as well as the width and height of the Canvas. Finally, set the visibility of the start button and time label to be false.
 
