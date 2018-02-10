@@ -26,12 +26,10 @@ First we initialize 3 global integer variables to be zero. These variables hold 
 
 Now add the logic for when the start button is pressed. First, enable the clock and set the 'start' variable to be the clock's current time. Then set the 'pause' variable to a randomly generated number between 1 and 3. The number added to 'pause' is then added to the clock. Next, move the ImageSprite to a random (x,y) coordinate within the Canvas. Make sure to factor in the width and height of the ImageSprite as well as the width and height of the Canvas. Finally, set the visibility of the start button and time label to be false.
 
-![](https://s31.postimg.org/qmajfignv/Capture6.png)
+![](https://postimg.org/image/ep7ll0bwf/][img]https://s19.postimg.org/ep7ll0bwf/blocks_1.png)
 
 Adding the functionality of the timer is as easy as setting the cat to be visible.
 
-![](https://s31.postimg.org/s2m1xnjkr/Capture7.png)
+![](https://postimg.org/image/cxemq3ktr/][img]https://s19.postimg.org/cxemq3ktr/blocks_2.png)
 
 The last thing that we need to do is add the functionality for when the ImageSprite is pressed. Set the 'time' variable to be the duration between when the start button was pressed and when the ImageSprite was pressed. Then, add math functionality to subtract the 'pause' variable from that number to get the user's reaction time. Set the time label to display the user's time and make it visible. Optionally, you can make the ImageSprite be invisible after touching it.
-
-![](https://s31.postimg.org/ezqfedtcr/Capture8.png)
