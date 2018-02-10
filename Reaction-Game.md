@@ -16,7 +16,7 @@ Now insert a Canvas under the bottom label and change its height and width to 'F
 ![](https://s31.postimg.org/pstc95l97/Capture3.png)
 
 Lastly, insert a Clock from the 'Sensors' tab of the 'Palette' panel.  Initialize the clock to disabled by un-checking the 'TimerEnabled' box in properties. 
-Likewise, ensure the cat sprite & time label are initialized to invisible (by un-checking the 'Visible' box in their respective property).  
+Likewise, ensure the cat sprite & time label are initialized to invisible (by un-checking the 'Visible' box in their respective properties).  
 
 ![](https://s19.postimg.org/ehjyoelhf/designer.png)
 
